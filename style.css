@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1{
+    background-color: #081b31;
+    color: white;
+    height: 4rem;
+    line-height: 4rem;
+
+
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+     display: flex; 
+    justify-content: center; 
+    text-align: center;
+    transition: transform 0.2s;
+}
+.choice img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: opacity 0.3 ease;
+}
+
+.choice img:hover{
+    opacity: 0.5;
+    cursor: pointer;
+    /* transition: opacity 0.3s ease; optional for smooth fade */
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+
+}
+.score_board{
+    display: flex;
+    /* text-align: center; */
+    justify-content: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+#your-score{
+    font-size: 4rem;
+}
+#comp-score{
+    font-size: 4rem;
+}
+.msg_container{
+    margin-top: 2rem;
+}
+#msg{
+    margin-top: 3rem;
+    background-color: #081b31;
+    color: white;
+    font-size: 1.5rem;
+    height: 3rem;
+    text-align: center;
+    line-height: 3rem;
+    display: inline ;
+    padding: 0.8rem;
+    border-radius: 1rem;
+}
+
+.flash-win {
+    box-shadow: 0 0 20px 5px green;
+    transform: scale(1.1); /* slight pop effect */
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+/* Flash red on lose */
+.flash-lose {
+    box-shadow: 0 0 20px 5px red;
+    transform: scale(1.1);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+.flash-draw {
+    box-shadow: 0 0 20px 5px blue;
+    transform: scale(1.05);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
